@@ -1,0 +1,44 @@
+﻿# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials*.json
+
+# Data (real/private data must never be committed)
+data/*
+!data/sample/
+!data/README.md
+*.csv
+*.tsv
+*.parquet
+*.jsonl
+!data/sample/*.csv
+!data/sample/*.jsonl
+
+# Models and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.h5
+checkpoints/
+models/
+runs/
+wandb/
+mlruns/
+
+# Python / notebooks / tooling (generic)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
