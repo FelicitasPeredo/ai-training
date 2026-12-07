@@ -24,11 +24,19 @@ _Dependency installation steps will be added once the stack is chosen._
 
 _To be defined when training starts._
 
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
 ## Project layout
 
 ```
 configs/      placeholder configs (fictitious values only)
 data/sample/  small synthetic samples only
+tests/        pytest tests (e.g. .gitignore security rules)
 ```
 
 ## Security and data rules
